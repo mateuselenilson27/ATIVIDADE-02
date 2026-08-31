@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ze Ramalho</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #111, #292929);
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 900px;
+            padding: 40px;
+        }
+
+        .foto {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .conteudo {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 30px;
+        }
+
+        .botao {
+            display: inline-block;
+            padding: 15px 35px;
+            background: #1900ff;
+            color: #111;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            transform: scale(1.08);
+            background: #fff;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .foto {
+                width: 250px;
+                height: 330px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+        <img src="IMAGEM/ramalho.webp" alt="lik" class="foto">
+
+        <div class="conteudo">
+            <h1>Click aqui Para Saber a historia da Melhor Musica De Ze Ramalho 🙂‍↔ </h1>
+
+            <a href="http://127.0.0.1:5500/detalhes.html" class="botao" target="_blank" rel="noopener noreferrer">
+               Click E saiba Um Pouco 
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
